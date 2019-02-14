@@ -18,7 +18,8 @@ HaneulMyo 의수는 아래와 같은 요소로 구성됩니다.
 이 위키는 위와 같은 방식으로 내용을 구분해 문서를 작성하였으며 아래 문서 목록을 통해 자세한 내용을 열람할 수 있습니다.
 
 ## 문서 목록
-* [저장소 구조](https://github.com/Dictor/HaneulMyo/wiki/%EC%A0%80%EC%9E%A5%EC%86%8C-%EA%B5%AC%EC%A1%B0)
+* [저장소 구조](/Dictor/HaneulMyo/wiki/저장소-구조)
+* **[제작 방법](/Dictor/HaneulMyo/wiki/제작-방법)**
 
 ## 기여자
 * 위키, 프로그래밍 : 김정현 (하늘고 4기 졸업, 한양대학교 재학 / kimdictor@gmail.com)
