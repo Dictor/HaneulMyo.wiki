@@ -32,8 +32,22 @@ HM 모듈의 CPU인 CC2540 모듈의 펌웨어를 갈아엎기 위해서는 PC�
 
 이 방법은 [CCLoader](https://github.com/RedBearLab/CCLoader)을 기반에 둔다. 자세한 내용은 링크를 참조하라.
 
+**회로도**
 ![HM-10 CCLoader 배선도](/Dictor/HaneulMyo/wiki/image/HM-10_CCloader.png)
 ![HM-11 CCLoader 배선도](/Dictor/HaneulMyo/wiki/image/HM-11_CCloader.png)
 
+1. 배선도 대로 회로를 배선한다. DD, DC, RESET 단자는 HM 모듈의 기판에 직접 납땜하여 연결하여야 한다. 회로도의 Method 1, 2는 아래를 참고하여 편한 방법중 하나를 선택하여 배선하면 된다.
+* Method 1 : LDO 포함된 제품을 구매했으면 이 방법대로 3개의 신호선만 직접 납땜하고 전원 2개 선은 제품의 단자를 통해 배선하면 된다.
+* Method 2 : 그냥 HM 모듈만 샀을경우 이 방법처럼 직접 납땜하여야 한다.
+
+2. 명령프롬프트를 열고 tool\CCLoader 폴더 또는 링크된 레포의 CCLoader 프로그램을 이용해서 프로그래밍을 진행한다. (예시 명령어 : CCLoader.exe COM1 Myo2541.bin 0) 펌웨어 파일은 tool\CCLoader\Myo2541.bin 파일을 사용하거나 [MyoBridge 레포](https://github.com/vroland/MyoBridge/tree/master/myobridge_firmware)에 있는 파일을 사용하라.
+
+**CC254X 칩셋의 IO tolerance는 명세상 VDD + 0.3V (MAX 3.9V)이나 경험적으로 아두이노와 칩셋간 레벨쉬프터 없이 문제 없이 진행되어 회로도에서는 생략했다. 관련해서 칩이 죽는 이슈가 발생할시 신호선에 레벨 쉬프터 추가를 시도해볼 수 있겠다.**
 
 ### 방법 2. CC Debugger
+TI사의 공식 CC254X 칩셋 공식 디버거인 CC Debugger를 이용할 수 있다. 구체적인 방법은 [Myobridge의 위키](https://github.com/vroland/MyoBridge/wiki/Getting-Started-with-MyoBridge-Firmware#connecting-to-cc-debugger)를 참고하라.
+
+**필자도 제작 중 방법 2 를 먼저 시도했으나 모두 실패했기에 방법 1을 권장한다.** _CC Debugger 장치는 하늘고에서는 7기 최진혁군이 가지고 있으므로 필요하면 문의해보기 바란다._
+
+## 추가 정보
+* Myo bridge 펌웨어를 올리면 AT 커맨드를 포함한 모든 HM 모듈 본래 기능이 먹통이 된다. 원상복구 시키고 싶으면 펌웨어 파일을 원본으로 교체해서 다시 프로그래밍하면 된다. tools/CCLoader/CC2541hm10v540.bin 파일을 사용하거나 제조사 홈페이지에서 구할 수 있다. 
