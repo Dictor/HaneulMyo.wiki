@@ -32,9 +32,8 @@ HM 모듈의 CPU인 CC2540 모듈의 펌웨어를 갈아엎기 위해서는 PC�
 
 이 방법은 [CCLoader](https://github.com/RedBearLab/CCLoader)을 기반에 둔다. 자세한 내용은 링크를 참조하라.
 
-![HM-10 CCLoader 배선도](/Dictor/HaneulMyo/wiki/image/HM-10 CCloader.png)
-![HM-11 CCLoader 배선도](/Dictor/HaneulMyo/wiki/image/HM-11 CCloader.png)
-
+![HM-10 CCLoader 배선도](/Dictor/HaneulMyo/wiki/image/HM-10_CCloader.png)
+![HM-11 CCLoader 배선도](/Dictor/HaneulMyo/wiki/image/HM-11_CCloader.png)
 
 
 ### 방법 2. CC Debugger
